@@ -217,5 +217,5 @@ meta_title: 'Kontingent og priser for elever'
 meta_description: 'Se hvad det koster at være elev på Mors-Thy Håndbold Akademi: forbrug, kontingent til HF Mors og akademiet, elitetillæg og husleje.'
 meta_noindex: false
 updated_by: d00c789f-53fb-4450-a58d-3a27e8ed35bc
-updated_at: 1796299676
+updated_at: 1796299867
 ---
