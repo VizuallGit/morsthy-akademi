@@ -25,3 +25,11 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+# Udgives af composer install (Drift: Ret git)
+/public/vendor/iconamic
+/public/vendor/mailchimp
+/public/vendor/statamic-bard-color-picker
+/public/vendor/statamic-bard-texstyle
+/public/vendor/statamic-consent-manager
+/public/vendor/statamic-iconify
+/public/vendor/statamic-logger
