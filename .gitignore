@@ -33,3 +33,6 @@ Thumbs.db
 /public/vendor/statamic-consent-manager
 /public/vendor/statamic-iconify
 /public/vendor/statamic-logger
+
+# Formularindsendelser er persondata – holdes ude af git (10/12-2026)
+/storage/forms
