@@ -36,3 +36,5 @@ Thumbs.db
 
 # Formularindsendelser er persondata – holdes ude af git (10/12-2026)
 /storage/forms
+/public/vendor/modo-core
+/public/vendor/visual-editor
