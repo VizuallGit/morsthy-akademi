@@ -867,16 +867,16 @@
         },
         {
             "name": "eminos/statamic-consent-manager",
-            "version": "v2.1.0",
+            "version": "v2.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/eminos/statamic-consent-manager.git",
-                "reference": "8a27eba4f06d6402d4d9acda3f6f9a30b4bda233"
+                "reference": "e51146e2f6cbb6b15b816a763e2c23ab1744819b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/eminos/statamic-consent-manager/zipball/8a27eba4f06d6402d4d9acda3f6f9a30b4bda233",
-                "reference": "8a27eba4f06d6402d4d9acda3f6f9a30b4bda233",
+                "url": "https://api.github.com/repos/eminos/statamic-consent-manager/zipball/e51146e2f6cbb6b15b816a763e2c23ab1744819b",
+                "reference": "e51146e2f6cbb6b15b816a763e2c23ab1744819b",
                 "shasum": ""
             },
             "require": {
@@ -929,10 +929,10 @@
             ],
             "support": {
                 "issues": "https://github.com/eminos/statamic-consent-manager/issues",
-                "source": "https://github.com/eminos/statamic-consent-manager/tree/v2.1.0"
+                "source": "https://github.com/eminos/statamic-consent-manager/tree/v2.2.1"
             },
-            "time": "2026-11-16T09:50:55+00:00",
-            "published-time": "2026-11-16T09:52:12+00:00"
+            "time": "2026-12-14T10:03:05+00:00",
+            "published-time": "2026-12-14T10:03:10+00:00"
         },
         {
             "name": "eminos/statamic-iconify",
