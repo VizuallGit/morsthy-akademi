@@ -5911,16 +5911,16 @@
         },
         {
             "name": "statamic-addon/modo-core",
-            "version": "v1.20.5",
+            "version": "v1.22.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:VizuallGit/statamic-addon-modo-core.git",
-                "reference": "ac45607bb9fd6e9be27b87eb36bc811b5bafb8f0"
+                "reference": "c612694729f7c7cae418c280f711daf9d3e7596f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://repo.packagist.com/vizuall/dists/statamic-addon/modo-core/1.20.5.0/ac45607bb9fd6e9be27b87eb36bc811b5bafb8f0.zip",
-                "reference": "ac45607bb9fd6e9be27b87eb36bc811b5bafb8f0",
+                "url": "https://repo.packagist.com/vizuall/dists/statamic-addon/modo-core/1.22.0.0/c612694729f7c7cae418c280f711daf9d3e7596f.zip",
+                "reference": "c612694729f7c7cae418c280f711daf9d3e7596f",
                 "shasum": ""
             },
             "require": {
@@ -5954,24 +5954,24 @@
             ],
             "description": "MODO° Core – fælles fundament for MODO°-modulerne: AI-forbindelse, kø, faste navne og pause.",
             "support": {
-                "source": "https://github.com/VizuallGit/statamic-addon-modo-core/tree/v1.20.5",
+                "source": "https://github.com/VizuallGit/statamic-addon-modo-core/tree/v1.22.0",
                 "issues": "https://github.com/VizuallGit/statamic-addon-modo-core/issues"
             },
-            "time": "2026-12-17T21:42:51+00:00",
-            "published-time": "2026-12-17T21:43:18+00:00"
+            "time": "2026-12-17T22:55:49+00:00",
+            "published-time": "2026-12-17T22:56:07+00:00"
         },
         {
             "name": "statamic-addon/visual-editor",
-            "version": "v1.1.828",
+            "version": "v1.1.829",
             "source": {
                 "type": "git",
                 "url": "https://github.com/VizuallGit/statamic-addon-visual-editor.git",
-                "reference": "69a12e61689b0307621ac5b722ab747a01dd6937"
+                "reference": "522b377f5a835ec94256d5a0e278677235f7388d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/VizuallGit/statamic-addon-visual-editor/zipball/69a12e61689b0307621ac5b722ab747a01dd6937",
-                "reference": "69a12e61689b0307621ac5b722ab747a01dd6937",
+                "url": "https://api.github.com/repos/VizuallGit/statamic-addon-visual-editor/zipball/522b377f5a835ec94256d5a0e278677235f7388d",
+                "reference": "522b377f5a835ec94256d5a0e278677235f7388d",
                 "shasum": ""
             },
             "require": {
@@ -6015,10 +6015,10 @@
             ],
             "support": {
                 "issues": "https://github.com/VizuallGit/statamic-addon-visual-editor/issues",
-                "source": "https://github.com/VizuallGit/statamic-addon-visual-editor/tree/v1.1.828"
+                "source": "https://github.com/VizuallGit/statamic-addon-visual-editor/tree/v1.1.829"
             },
-            "time": "2026-12-17T17:39:56+00:00",
-            "published-time": "2026-12-17T17:40:42+00:00"
+            "time": "2026-12-17T22:24:32+00:00",
+            "published-time": "2026-12-17T22:27:50+00:00"
         },
         {
             "name": "statamic-rad-pack/mailchimp",
