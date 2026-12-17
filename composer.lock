@@ -5962,16 +5962,16 @@
         },
         {
             "name": "statamic-addon/visual-editor",
-            "version": "v1.1.823",
+            "version": "v1.1.824",
             "source": {
                 "type": "git",
                 "url": "https://github.com/VizuallGit/statamic-addon-visual-editor.git",
-                "reference": "cdbfc06cb9d2632aa0dede1cabfb3ff09149ae11"
+                "reference": "74b5447b9e0826450c6e93451022c493b46a1dfe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/VizuallGit/statamic-addon-visual-editor/zipball/cdbfc06cb9d2632aa0dede1cabfb3ff09149ae11",
-                "reference": "cdbfc06cb9d2632aa0dede1cabfb3ff09149ae11",
+                "url": "https://api.github.com/repos/VizuallGit/statamic-addon-visual-editor/zipball/74b5447b9e0826450c6e93451022c493b46a1dfe",
+                "reference": "74b5447b9e0826450c6e93451022c493b46a1dfe",
                 "shasum": ""
             },
             "require": {
@@ -6015,10 +6015,10 @@
             ],
             "support": {
                 "issues": "https://github.com/VizuallGit/statamic-addon-visual-editor/issues",
-                "source": "https://github.com/VizuallGit/statamic-addon-visual-editor/tree/v1.1.823"
+                "source": "https://github.com/VizuallGit/statamic-addon-visual-editor/tree/v1.1.824"
             },
-            "time": "2026-11-13T17:58:46+00:00",
-            "published-time": "2026-11-13T18:00:23+00:00"
+            "time": "2026-12-17T13:09:00+00:00",
+            "published-time": "2026-12-17T13:09:25+00:00"
         },
         {
             "name": "statamic-rad-pack/mailchimp",
